@@ -1,12 +1,13 @@
 <div align="center">
-  <!-- Banner / Header Art -->
-  <img src="./image_use.jpg" alt="Koi Art Banner" width="380" />
-  <br /><br />
+  <!-- Full-Width Banner -->
+  <img src="./image_use_2.jpg" alt="Profile Banner" width="100%" />
+  <br />
 
-  <!-- Profile Avatar & Name -->
-  <img src="./prakhar-image.jpeg" alt="Prakhar Pachauri" width="130" height="130" />
+  <!-- Profile Avatar -->
+  <img src="./prakhar-image.jpeg" alt="Prakhar Pachauri" width="145" height="145" />
 
   # Prakhar Pachauri
+
   **`@Prakharpachauri` • Software Engineering Intern • B.Tech CSE @ GLA University**
 
   *Building full-stack applications end-to-end: React & Tailwind frontends, Spring Boot REST APIs, and robust SQL databases.*
@@ -24,10 +25,10 @@
 
 Computer Science undergraduate (2022–2026) at **GLA University, Mathura**. Strong foundation in **Java, Data Structures & Algorithms, and SQL**. Passionate about crafting clean UIs, scalable backends, and well-documented open-source repositories.
 
-- 🔭 **Working on:** Full-stack React & Spring Boot systems
-- 🌱 **Focusing on:** System Design, DSA & Backend Architecture
-- 🤝 **Open to:** Software Engineering Internships & Full-Time Roles
-- 📞 **Contact:** `+91-7999999999`
+* 🔭 **Working on:** Full-stack React & Spring Boot systems
+* 🌱 **Focusing on:** System Design, DSA & Backend Architecture
+* 🤝 **Open to:** Software Engineering Internships & Full-Time Roles
+* 📞 **Contact:** `+91-7983974256`
 
 ---
 
@@ -68,19 +69,19 @@ Computer Science undergraduate (2022–2026) at **GLA University, Mathura**. Str
 
 ### 🚀 :: featured projects
 
-- **🛒 Polaroid E-Commerce Platform** — `React` `Vite` `Tailwind` `Spring Boot`  
+* **🛒 Polaroid E-Commerce Platform** — `React` `Vite` `Tailwind` `Spring Boot`  
   Built a responsive electronics storefront with a custom bento-grid design system, React Router pages, and Context-based cart. Integrated `/api/products` with an offline fallback mode and authored a one-click Windows launcher that auto-installs Node.js, JDK, Maven, and npm dependencies.
 
-- **🎬 Movie Recommendation System** — `Python` `ML` `TMDB API`  
+* **🎬 Movie Recommendation System** — `Python` `ML` `TMDB API`  
   Engineered a content-based recommendation engine using `CountVectorizer` and cosine similarity to match titles, paired with dynamic movie poster fetching via the TMDB API.
 
-- **🏦 Online Banking System** — `SQL` `Authentication` `Backend`  
+* **🏦 Online Banking System** — `SQL` `Authentication` `Backend`  
   Simulated core banking workflows (deposits, withdrawals, fund transfers) backed by a normalized SQL schema, secure login authentication, and full transaction history tracking.
 
-- **🎓 Student Management System** — `Desktop App` `MySQL` `CRUD`  
+* **🎓 Student Management System** — `Desktop App` `MySQL` `CRUD`  
   Developed a desktop application for academic record management with MySQL integration and multi-criteria search/filtering by roll number, name, and course.
 
-- **📚 [C-Programs](https://github.com/Prakharpachauri/C-Programs) & Python Repositories** — `148 Total Scripts`  
+* **📚 [C-Programs](https://github.com/Prakharpachauri/C-Programs) & Python Repositories** — `148 Total Scripts`  
   Curated 70 C programs and 78 Python scripts (including a Library Management System and Tic-Tac-Toe) organized into 11 topic folders each, complete with build documentation and strict compiler verification (`-Wall -Wextra -pedantic`).
 
 ---
@@ -88,20 +89,20 @@ Computer Science undergraduate (2022–2026) at **GLA University, Mathura**. Str
 ### 💼 :: experience & education
 
 **Software Engineering Intern — ADRDE (Agra)** `Jun 2024 – Jul 2024`
-- Developed a responsive e-commerce storefront showcasing and selling ADRDE products.
-- Engineered product listings, intuitive navigation, and responsive layouts using HTML, CSS, and JavaScript.
+* Developed a responsive e-commerce storefront showcasing and selling ADRDE products.
+* Engineered product listings, intuitive navigation, and responsive layouts using HTML, CSS, and JavaScript.
 
 **Education**
-- **B.Tech in Computer Science** — GLA University, Mathura (`2022–2026`) • *CGPA: 6.8*
-- **Intermediate & High School** — Kendriya Vidyalaya No. 2, Agra • *Class XII: 74% • Class X: 82%*
+* **B.Tech in Computer Science** — GLA University, Mathura (`2022–2026`) • *CGPA: 6.8*
+* **Intermediate & High School** — Kendriya Vidyalaya No. 2, Agra • *Class XII: 74% • Class X: 82%*
 
 ---
 
 ### 📊 :: github analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prakharpachauri&show_icons=true&theme=transparent&title_color=E63946&icon_color=E63946&text_color=8B949E&border_color=30363D" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prakharpachauri&layout=compact&theme=transparent&title_color=E63946&text_color=8B949E&border_color=30363D" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Prakharpachauri&show_icons=true&theme=transparent&hide_border=true&title_color=E63946&icon_color=E63946&text_color=8b949e" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prakharpachauri&layout=compact&theme=transparent&hide_border=true&title_color=E63946&text_color=8b949e" height="165" alt="Top Languages" />
 </div>
 
 <div align="center">
