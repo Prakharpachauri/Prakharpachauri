@@ -1,13 +1,8 @@
 <div align="center">
-  <!-- Full-Width Banner -->
-  <img src="./image_use_2.jpg" alt="Profile Banner" width="100%" />
-  <br />
-
-  <!-- Profile Avatar -->
-  <img src="./prakhar-image.jpeg" alt="Prakhar Pachauri" width="145" height="145" />
+  <!-- Composite LinkedIn-Style Banner & Avatar -->
+  <img src="./image_use_3.jpg" alt="Prakhar Pachauri Banner" width="100%" />
 
   # Prakhar Pachauri
-
   **`@Prakharpachauri` • Software Engineering Intern • B.Tech CSE @ GLA University**
 
   *Building full-stack applications end-to-end: React & Tailwind frontends, Spring Boot REST APIs, and robust SQL databases.*
