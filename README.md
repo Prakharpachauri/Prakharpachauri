@@ -1,10 +1,10 @@
 <div align="center">
-  <!-- Banner / Header Art -->
-  <img src="./image_use.jpg" alt="Koi Art Banner" width="100%" height="260" style="object-fit: cover; border-radius: 12px;" />
+  <!-- Banner / Header Art (Use a wide-cropped version of image_use.jpg for best results) -->
+  <img src="./image_use.jpg" alt="Koi Art Banner" width="100%" />
   <br /><br />
 
-  <!-- Profile Avatar & Name -->
-  <img src="./prakahr image.jpeg" alt="Prakhar Pachauri" width="140" height="140" style="border-radius: 50%; object-fit: cover; border: 4px solid #E63946;" />
+  <!-- Profile Avatar & Name (Rename 'prakahr image.jpeg' to 'prakhar-image.jpeg' in your repo) -->
+  <img src="./prakhar-image.jpeg" alt="Prakhar Pachauri" width="140" height="140" />
 
   # Prakhar Pachauri
   **`@Prakharpachauri` • Software Engineering Intern • B.Tech CSE @ GLA University**
@@ -20,10 +20,8 @@
 
 ---
 
-<!-- Two-Column Dashboard Layout Inspired by Social Profile Cards -->
 <table>
   <tr>
-    <!-- Left Sidebar Column: Bio, Experience & Education -->
     <td width="35%" valign="top">
       <h3>📌 :: profile & bio</h3>
       <p>
@@ -33,7 +31,7 @@
         <li>🔭 <b>Working on:</b> Full-stack React & Spring Boot systems</li>
         <li>🌱 <b>Focusing on:</b> System Design, DSA & Backend Architecture</li>
         <li>🤝 <b>Open to:</b> Software Engineering Internships & Full-Time Roles</li>
-        <li>📞 <b>Contact:</b> <code>+91-9999999999</code></li>
+        <li>📞 <b>Contact:</b> <code>+91-7983974256</code></li>
       </ul>
       <hr />
       <h3>💼 :: experience</h3>
@@ -62,7 +60,6 @@
         <li>⚙️ <b>70 C Programs</b> across 11 topic folders (compiled cleanly with <code>-Wall -Wextra -pedantic</code>)</li>
       </ul>
     </td>
-    <!-- Right Main Feed Column: Tech Stack, Featured Projects & GitHub Stats -->
     <td width="65%" valign="top">
       <h3>🛠️ :: tech stack & core skills</h3>
       <p><b>Languages:</b></p>
